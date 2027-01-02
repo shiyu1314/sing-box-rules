@@ -1,0 +1,9 @@
+{
+    "version": 5,
+    "rules": [
+        {
+            "domain": "azurecr.cn",
+            "domain_suffix": ".azurecr.cn"
+        }
+    ]
+}
